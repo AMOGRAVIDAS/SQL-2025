@@ -1,0 +1,7 @@
+um cliente pode ter varias faturas (1-n)
+uma fatura pode ter varios produtos (1-n)
+um funcionario pode ter varios cliente (1-n)
+um produto pode ser comprado por varios cliente (1-n)
+varios produtos podem ser comprados por varios produtos (n-n)
+um cliente pode ter varios produtos (1-n)
+um cliente pode ser atendido por varios funcionarios (1-n)
